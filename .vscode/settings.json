@@ -1,0 +1,4 @@
+{
+  "tailwindCSS.experimental.classRegex": [["tw`([^`]*)`"]],
+  "editor.formatOnSave": true,
+}

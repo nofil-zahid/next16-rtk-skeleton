@@ -1,0 +1,11 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+echo "Running lint..."
+npm run lint
+
+echo "Running type check..."
+npx tsc --noEmit
+
+echo "Building project..."
+npm run build

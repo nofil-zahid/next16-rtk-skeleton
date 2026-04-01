@@ -1,0 +1,89 @@
+@import 'tailwindcss';
+
+/* Define custom colors via @theme (Tailwind v5 / v4+ recommended way) */
+@theme {
+  --color-navy: #0b1f3a;
+  --color-blue: #1d4ed8;
+  --color-sky: #0ea5e9;
+  --color-amber: #b45309;
+  --color-red: #dc2626;
+  --color-green: #15803d;
+
+  /* Neutral / Background */
+  --color-body: #1e293b;
+  --color-gray: #64748b;
+  --color-lightBlue: #eff6ff;
+  --color-white: #ffffff;
+}
+
+/* -------------------------------
+   Custom Typography Utility Classes
+   ------------------------------- */
+@layer components {
+  /* Page Title: 24px, semibold, Navy */
+  .page-title {
+    @apply text-2xl font-semibold text-navy;
+  }
+
+  /* Section Heading: 18px, semibold, Navy */
+  .section-heading {
+    @apply text-lg font-semibold text-navy;
+  }
+
+  /* Card Title: 14px, semibold, Body */
+  .card-title {
+    @apply text-sm font-semibold text-body;
+  }
+
+  /* Body / Table Text: 14px, regular, Body */
+  .body-text {
+    @apply text-sm font-normal text-body;
+  }
+
+  /* Metadata / Timestamp: 12px, regular, Gray */
+  .metadata-text {
+    @apply text-xs font-normal text-gray;
+  }
+
+  /* Status Badge: 12px, medium, role-colored (example: use color classes) */
+  .status-badge {
+    @apply text-xs font-medium px-2 py-1 rounded-full inline-block;
+  }
+
+  /* Code / Reference: 13px, monospace */
+  .code-text {
+    @apply text-[13px] font-mono text-body bg-lightBlue px-1 rounded;
+  }
+}
+
+/* -------------------------------
+   Optional Reusable Component Classes
+   ------------------------------- */
+@layer components {
+  /* Card Component */
+  .card {
+    @apply bg-white shadow-md rounded-md p-4;
+  }
+
+  /* Button Variants Example */
+  .btn-primary {
+    @apply bg-blue text-white font-semibold px-4 py-2 rounded hover:bg-sky;
+  }
+
+  .btn-danger {
+    @apply bg-red text-white font-semibold px-4 py-2 rounded hover:bg-amber;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+button {
+  cursor: pointer;
+}
